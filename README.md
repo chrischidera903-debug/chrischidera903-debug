@@ -1,16 +1,38 @@
-## Hi there 👋
+# 👋 Hi, I'm Chris Chidera
 
-<!--
-**chrischidera903-debug/chrischidera903-debug** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a beginner front-end web developer passionate about building clean, responsive websites using HTML and CSS.  
+I enjoy turning ideas into simple, functional user interfaces.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Skills
+- HTML5
+- CSS3
+- Responsive Web Design
+- Git & GitHub
+
+---
+
+## 📱 Projects
+
+### Phone Store Website (Asaba)
+A responsive phone & accessories store website inspired by a real local business in Asaba.
+
+- Mobile-first design
+- Clean product layout
+- Simple and user-friendly UI
+
+🔗 Live Demo: https://chrischidera903-debug.github.io/phone-store-website  
+🔗 GitHub Repo: https://github.com/chrischidera903-debug/phone-store-website
+
+---
+
+## 🎯 Goals
+- Improve my front-end skills
+- Learn JavaScript next
+- Build real-world projects
+
+---
+
+## 📫 Contact
+- GitHub: https://github.com/chrischidera903-debug
